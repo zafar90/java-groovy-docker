@@ -10,7 +10,7 @@ node{
       }       
      
      stage ('Test'){
-         def mvnHome =  tool name: 'Maven 3.5.4', type: 'maven'    
+         //def mvnHome =  tool name: 'Maven 3.5.4', type: 'maven'    
          sh "/opt/maven/bin/mvn verify; sleep 3"
       }
       
